@@ -2,7 +2,7 @@ import React from "react";
 
 const Contact = () => {
   return (
-    <div className="h-screen flex justify-center items-center bg-white">
+    <div className="h-screen flex justify-center items-center bg-[#FFF5FA]">
       <div className="h-9/10 w-5/6 bg-[#FFD3FC] rounded-2xl flex shadow-xl">
 
       

@@ -1,5 +1,6 @@
 import React from 'react'
 import { useState } from 'react'
+import Waves from './Waves'
 
 const Features = () => {
   const [activeFeature,setActiveFeature] = useState(null)
@@ -151,7 +152,6 @@ const Features = () => {
                 </div>
               )}
             </div>
-
 
         </div>
   )

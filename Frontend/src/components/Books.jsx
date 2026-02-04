@@ -1,5 +1,5 @@
     import React from 'react'
-    import Navbar from './Landing/Navbar'
+    import Navbar from './Navbar'
     const Books = () => {
     return (
         <div>

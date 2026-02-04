@@ -1,7 +1,7 @@
   import React from 'react'
   
-  import Navbar from './Navbar'
-  import NavbarWithOutLogin from './NavbarWithoutLongIn'
+  import Navbar from '../Navbar'
+  import NavbarWithOutLogin from '../NavbarWithoutLongIn'
   import Features from './Features'
   import Sliding from './Sliding'
   import Contact from './Contact'
@@ -11,7 +11,7 @@
     
 
     return (
-      <div className="pt-40">
+      <div className="pt-40 bg-[#FFF5FA]">
         <Navbar />
         <div className=' hero flex justify-center flex-col items-center'>
 

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   return (
@@ -14,21 +15,21 @@ const Navbar = () => {
           
           {/* LEFT LINKS */}
           <div className="flex gap-6">
-            <li className="bg-purple-200/10 px-4 rounded-full text-black hover:bg-[#F37FCC] hover:text-purple-900 transition-all duration-300">
+            <Link to='/landing' className="bg-purple-200/10 px-4 rounded-full text-black hover:bg-[#F37FCC] hover:text-purple-900 transition-all duration-300">
               Home
-            </li>
-            <li className="bg-purple-200/10 px-4 rounded-full text-black hover:bg-[#F37FCC] hover:text-purple-900 transition-all duration-300">
+            </Link>
+            <Link to="/hospital" className="bg-purple-200/10 px-4 rounded-full text-black hover:bg-[#F37FCC] hover:text-purple-900 transition-all duration-300">
               Hospitals
-            </li>
-            <li className="bg-purple-200/10 px-4 rounded-full text-black hover:bg-[#F37FCC] hover:text-purple-900 transition-all duration-300">
+            </Link>
+            <Link to="/books" className="bg-purple-200/10 px-4 rounded-full text-black hover:bg-[#F37FCC] hover:text-purple-900 transition-all duration-300">
               Books
-            </li>
-            <li className="bg-purple-200/10 px-4 rounded-full text-black hover:bg-[#F37FCC] hover:text-purple-900 transition-all duration-300">
+            </Link>
+            <Link to="/analysis" className="bg-purple-200/10 px-4 rounded-full text-black hover:bg-[#F37FCC] hover:text-purple-900 transition-all duration-300">
               Analysis
-            </li>
-            <li className="bg-purple-200/10 px-4 rounded-full text-black hover:bg-[#F37FCC] hover:text-purple-900 transition-all duration-300">
+            </Link>
+            <Link to="/diet" className="bg-purple-200/10 px-4 rounded-full text-black hover:bg-[#F37FCC] hover:text-purple-900 transition-all duration-300">
               Diet
-            </li>
+            </Link>
           </div>
 
           {/* RIGHT PROFILE */}
